@@ -109,13 +109,14 @@
 					This page uses
 					<a
 						href="https://svelte.dev/docs/kit/remote-functions#query.live"
-						><code>query.live</code></a
 					>
-					to turn Wikimedia EventStreams into a server-powered async generator.
-					The UI updates as new edits arrive. Source on
-					<a href="https://github.com/spences10/sveltekit-query-live"
-						>GitHub</a
-					>.
+						<code>query.live</code>
+					</a>
+					to turn Wikimedia EventStreams into a server-powered async
+					generator. The UI updates as new edits arrive. Source on
+					<a href="https://github.com/spences10/sveltekit-query-live">
+						GitHub
+					</a>.
 				</p>
 			</div>
 
@@ -186,9 +187,8 @@
 		<div class="stream-header">
 			<h2>Recent changes</h2>
 			<p>
-				Last updated {new Date(
-					snapshot.updated_at,
-				).toLocaleTimeString()}
+				Last updated
+				{new Date(snapshot.updated_at).toLocaleTimeString()}
 			</p>
 		</div>
 
@@ -213,11 +213,9 @@
 					<div class="change-meta">
 						<strong>{signed.format(change.byte_delta)}</strong>
 						<span>{change.user}</span>
-						<small
-							>{change.domain} · {relative_time(
-								change.timestamp,
-							)}</small
-						>
+						<small>
+							{change.domain} · {relative_time(change.timestamp)}
+						</small>
 					</div>
 				</a>
 			{:else}
@@ -271,12 +269,8 @@
 	.minor,
 	.bot {
 		font-family:
-			ui-sans-serif,
-			system-ui,
-			-apple-system,
-			BlinkMacSystemFont,
-			'Segoe UI',
-			sans-serif;
+			ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+			'Segoe UI', sans-serif;
 	}
 
 	.eyebrow {
